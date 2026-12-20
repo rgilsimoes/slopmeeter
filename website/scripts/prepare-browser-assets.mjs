@@ -5,11 +5,11 @@ import { dirname, join, resolve } from 'node:path';
 
 const website = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const destination = join(website, 'public', 'vendor');
-const pyodideDestination = join(destination, 'pyodide-0.27.7');
+const pyodideDestination = join(destination, 'pyodide-314.0.8');
 const pyodideSource = join(website, 'node_modules', 'pyodide');
 const runtimeFiles = [
   'pyodide.mjs',
-  'pyodide.asm.js',
+  'pyodide.asm.mjs',
   'pyodide.asm.wasm',
   'python_stdlib.zip',
   'pyodide-lock.json',

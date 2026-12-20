@@ -14,7 +14,7 @@
     "deploy": "wrangler pages deploy public --project-name=slopmeeter"
   },
   "devDependencies": {
-    "pyodide": "0.27.7",
-    "wrangler": "4.148.0"
+    "pyodide": "314.0.8",
+    "wrangler": "4.176.0"
   }
 }

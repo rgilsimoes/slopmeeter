@@ -14,7 +14,7 @@ function progress(runId, percent, title, detail) {
 async function loadAnalyzer(runId) {
   if (!pyodidePromise) {
     pyodidePromise = (async () => {
-      const runtimeBase = new URL('./vendor/pyodide-0.27.7/', self.location.href);
+      const runtimeBase = new URL('./vendor/pyodide-314.0.8/', self.location.href);
       const runtime = await import(new URL('pyodide.mjs', runtimeBase));
       const pyodide = await runtime.loadPyodide({ indexURL: runtimeBase.href });
       const wheelUrl = new URL('./vendor/slop_meeter-0.6.0-py3-none-any.whl', self.location.href);
